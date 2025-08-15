@@ -4,10 +4,10 @@ Peruskäyttöjärjestelmänä on **Windows 11 Enterprize** 24H2 koontikäännös
 
 # Apuohjelmat
 
-*ShareX-kuvakaappaus
-*Git-versiohallinta
-*WinSCP-tiedonsiirto-ohjelma
-*PuTTY-pääteohjelma
+*ShareX-kuvakaappaus |https://getsharex.com/downloads
+*Git-versiohallinta |https://git-scm.com/downloads/win
+*WinSCP-tiedonsiirto-ohjelma |https://winscp.net/eng/download.php
+*PuTTY-pääteohjelma |https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
 
 # Sovellusohjelmat
 
@@ -15,10 +15,10 @@ Peruskäyttöjärjestelmänä on **Windows 11 Enterprize** 24H2 koontikäännös
 *Word
 *Excel
 *PowerPoint
-*PDFGear
-*Draw.io desktop
-*Visual Studio Code
-*Github Desktop
+*PDFGear |https://www.pdfgear.com/download/
+*Draw.io desktop |https://github.com/jgraph/drawio-desktop/releases/tag/v28.0.6
+*Visual Studio Code |https://code.visualstudio.com/docs/setup/windows
+*Github Desktop |https://desktop.github.com/download/
 
 Lisäksi opettajan työasemaan asennetaan Windows-palvelimen etäpäätekäyttötyökalut
 
