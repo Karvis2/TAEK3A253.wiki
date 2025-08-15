@@ -18,7 +18,7 @@ Verkkokortti | Realtek PCIe GbE ajuri: `rt640x64.sys`
 Äänikortti | AMD High Definition Audio / Realtek Audio
 
 ## Koneiden nimet ja osoitteet
-Koneet nimetään seuraavalla tavalla: `WSEK3A253`, jossa kaksi viimeistä numeroa ovat koneen sijainti luokassa. Opettajan kone saa numeron 00
+Koneet nimetään seuraavalla tavalla: `WSEK3A253-??`, jossa kaksi viimeistä numeroa ovat koneen sijainti luokassa. Opettajan kone saa numeron 00
 Luokan muut koneet numeroidaan juoksevasti eturivistä alkaen vasemmalta oikealle.
 
 |koneen nimi | MAC-osoite | IP-osoite
