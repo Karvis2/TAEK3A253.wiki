@@ -10,7 +10,7 @@ Luokan A253 työasemat ovat **Lenovo ThinkCentre**-sarjan tietokoneita
 
 | Komponentti | Arvo |
 |---|---|
-Prosessori | AMD Rysen 7 PRO 8700GE 3.65 GHz
+Prosessori | AMD Ryzen 7 PRO 8700GE 3.65 GHz
 Keskusmuisti | 32 GB
 Levy 1 | 1 TB
 Näytönohjain | Radeon 780M Graphics
